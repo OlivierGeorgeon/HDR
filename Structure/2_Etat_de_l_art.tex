@@ -243,7 +243,7 @@ La Figure \ref{fig:blanket}, provenant de l'article d'Alexander Ororbia et Karl 
 		S: états des différents organes sensoriels.
 		A: états des différents effecteurs.
 		O: différentes variables représentant l'environnement.
-		La distribution de probabilité de Z ne dépend que des n\oe uds S et A qui constituent la \emph{couverture de Markov} de l'organisme qui lui masquent les états des variables $O$.}
+		La distribution de probabilité de Z ne dépend que des n\oe uds S et A qui constituent la \emph{couverture de Markov} de l'organisme qui lui masque les états des variables $O$.}
 	\label{fig:blanket}
 \end{figure}
 
@@ -267,7 +267,7 @@ comme si la couverture de Markov \emph{cachait} l'état du monde extérieur à l
 
 Le problème de l'inférence dans les réseaux bayésiens rejoint celui général de l'induction qui a été identifié sous de multiples formes. 
 Legg \cite{legg_universal_2007} l'illustre par un exemple simple. 
-Supposons que l'agent ait effectué la série d'observation \emph{2, 4, 6, 8}. 
+Supposons que l'agent ait effectué la série d'observations \emph{2, 4, 6, 8}. 
 Il pourrait inférer un modèle de l'environnement qui génère l'observation $o_t = 2t$. 
 Ce modèle prédirait la prochaine observation au temps 5: $o_5 = 10$. 
 Mais bien sûr, il existe une infinité de polynômes de degré $n$ compatibles avec une série de longueur $n$.
@@ -286,7 +286,7 @@ Gary Drescher résume ainsi le problème de l'induction :
 
 Le concept de couverture de Markov transcrit dans un langage scientifique les idées philosophiques liées à l'inaccessibilité du monde objectif évoquées en section \ref{sec:philosophie}.
 Dans le cadre de l'IA développementale, ce concept nous incite à ne pas viser le fait que l'agent puisse apprendre exactement la structure de son environnement, mais simplement construire une connaissance satisfaisante pour lui. 
-Il nous invite également à accepter d'imposer des choix à l'appareil inductif de l'agent, et à justifier ces choix par leur plausibilité biologique et évolutionnistes liées aux connaissances socle discutées en section \ref{sec:core}.
+Il nous invite également à accepter d'imposer des choix à l'appareil inductif de l'agent, et à justifier ces choix par leur plausibilité biologique et évolutionniste liées aux connaissances socles discutées en section \ref{sec:core}.
 
 Dans sa formulation la plus générale, ce problème d'induction a été formalisé par la théorie de l'inférence active que nous allons examiner maintenant.
 
@@ -526,7 +526,7 @@ Il argumente que la structure d'un système informatique est définie par son lo
 Dans ce cas, l'autonomie constitutive de l'entité est liée à sa capacité à réorganiser ou développer de nouveaux éléments de \an{software} au fil de son existence. 
 
 Terry Winograd et Fernando Flores \cite{winograd_understanding_1987} introduisent trois types de changement logiciels possibles:  l'ajustement de paramètres, la formation combinatoire de concepts et l'évolution de structure.
-L'évolution de structure d'un software, correspond, en terme informatique, à la réorganisation de son \emph{code exécutable} et possiblement à l'acquisition de nouveau code exécutable.
+L'évolution de structure d'un software, correspond, en termes informatiques, à la réorganisation de son \emph{code exécutable} et possiblement à l'acquisition de nouveau code exécutable.
 Winograd et Flores argumentent que c'est seulement quand le système initial n'a pas une structure directement reliée à la tâche envisagée par son concepteur qu'un système computationnel peut produire de nouvelles structures modelées par ses interactions avec l'environnement. 
 Ils notent que ceci est valable pour \og \an{any system whose internal structure can change as a result of perturbations, and computer programs share this quality} \fg, et que de tels \an{software} flexibles pourrait dépasser les limitations de leurs programmes initiaux. 
 Alexander Riegler \cite{riegler_when_2002} a aussi argumenté que le couplage structurel n'est pas nécessairement limité au domaine physique, mais les \an{softwares} informatiques peuvent aussi devenir \emph{incarnés} par le fait de l'évolution de leur couplage avec leur environnement et construire leurs propres objectifs qui sont nouveaux par rapport au système initial défini par le programmeur. 
@@ -560,7 +560,7 @@ Elle soulève de nombreuses questions auxquelles je tenterai des éléments de r
 La notion d'\emph{ancrage} de la connaissance et des symboles a souvent été proposée pour tenter d'expliquer comment la connaissance acquérait une signification. 
 L'anglais utilise le terme \an{grounding} qui correspond au sens de \og \emph{ancrage dans} \fg\ plutôt que \og \emph{ancrage à} \fg, 
 renvoyant à l'idée d'un fondement sous-jacent plutôt qu'à un point d'attache évitant une dérive. 
-Aux premiers temps de l'IA, les systèmes à base de règle ont été critiqués pour manipuler des connaissances \og hors sol \fg , mais aujourd'hui il est possible d'argumenter que les systèmes d'apprentissage machine sont toujours ancrés dans quelque chose: par exemple, les LLMs seraient ancrés dans leurs corpus de texte d'entrainement. 
+Aux premiers temps de l'IA, les systèmes à base de règles ont été critiqués pour manipuler des connaissances \og hors sol \fg , mais aujourd'hui il est possible d'argumenter que les systèmes d'apprentissage machine sont toujours ancrés dans quelque chose: par exemple, les LLMs seraient ancrés dans leurs corpus de texte d'entrainement. 
 La question n'est donc pas tant de savoir \emph{si} un système est ancré, mais plutôt \emph{dans quoi} il l'est, et dans quelle mesure cet ancrage confère du sens aux connaissances. 
 % Dr Jeff Beck machine learning street talk
 %La question est de savoir quel sorte d'ancrage on veut. A quoi est ancré la connaissance ? Est elle ancrée dans le langage, dans la physique ? dans l'expérience 
@@ -572,7 +572,7 @@ Parmi eux, Pei Wang a introduit l'expression de \emph{sémantique ancrée dans l
 La sémantique désigne l'étude des mécanismes par lesquels un sens et des conditions de vérité sont attribués aux mots, aux symboles et aux énoncés. 
 
 Wang se réfère aux  travaux d'Alfred Tarski \cite[\an{foundation of semantics} ]{tarski_semantic_1944} pour constater qu'en mathématique comme en intelligence artificielle, la plupart des sémantiques reposent sur un \emph{modèle}.
-Dans cette conception dite \an{model-theoretic}, la sémantique d'un langage $L$ implique un modèle $M$ et une interprétation $I$ qui mette en corresondance les mots de $L$ avec les objets et les relations de $M$: ``\an{the meaning of a word in L is defined as its image in M under I, and whether a statement in L is true is determined by whether it is mapped by I onto a fact in M}'' \cite[p.~284]{wang_experience-grounded_2005}. 
+Dans cette conception dite \an{model-theoretic}, la sémantique d'un langage $L$ implique un modèle $M$ et une interprétation $I$ qui mette en correspondance les mots de $L$ avec les objets et les relations de $M$: ``\an{the meaning of a word in L is defined as its image in M under I, and whether a statement in L is true is determined by whether it is mapped by I onto a fact in M}'' \cite[p.~284]{wang_experience-grounded_2005}. 
 Pour qu'une sémantique \an{model--theoretic} indique ce que les symboles signifient pour l'agent, il faudrait donc qu'elle soit basée sur un modèle construit par l'agent lui-même.
 En effet, si elle se base sur un modèle fourni par un humain, elle indiquera ce que les symboles signifient pour l'humain. 
 Fort de cette constatation, Wang propose son \an{experience-grounded semantics} comme une alternative aux \an{model-théoretic semantics} qui évite de recourir à un modèle présupposé.  

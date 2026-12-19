@@ -115,7 +115,7 @@ Lorsque l'agent se déplace, sa représentation de l'espace est mise à jour en 
 
 Ces travaux illustrent l'usage du modèle EDP et de la théorie des Evénements d'Interaction Valués dans un cadre robotique. 
 Ils montrent comment l'agent peut recevoir une structure de données complexe en \an{input}  représentant de nombreux événements d'interaction simultanés.  
-A notre connaissance, les expérimentations réalisées sont les premières à démontrer d'acquisition d'une structure spatiale chez un robot autonome. 
+A notre connaissance, les expérimentations réalisées sont les premières à démontrer l'acquisition d'une structure spatiale chez un robot autonome. 
 Elles fonctionnent par principe en monde ouvert: 
 la complexité potentiellement infinie du monde est maitrisée par le fait que l'agent apprend à organiser ses comportements dans le contexte de son champ visuel par nature fini. 
 Elles présentent toutefois la limitation de nécessiter que l'environnement soit majoritairement statique: l'agent n'a pas, à ce stade, la capacité d'isoler des objets mobiles. 
@@ -261,7 +261,7 @@ A ce jour ce contrôleur primitif  reconnait les huit décisions listées dans l
 \end{table}
 
 Petitcat ne dispose pas de capteur de mesure directe de la distance parcourue. 
-Son accéléromètre linéaire n'offre pas la précision suffisante pour dériver la vitesse linéaire et encore moins la distance parcourue. 
+Son accéléromètre linéaire n'offre pas la précision suffisante pour calculer par intégration la vitesse linéaire et encore moins la distance parcourue. 
 Les décisions \texttt{move} et \texttt{swipe} provoquent un déplacement du robot pendant une durée spécifiée par  la variable libre \texttt{duration}. 
 ECA décider d'une distance de translation et la convertit en durée sur la base de la vitesse estimée de à $300~mm/s$ pour renseigner la variable \texttt{duration}.
 
@@ -561,7 +561,7 @@ En présupposant leur existence sans en présupposer le contenu, ces modèles fa
 
 La section \ref{sec:petitcat} illustre comment la théorie des Evénements d'Interaction Valués s'applique au contrôle d'un robot autonome. 
 Elle montre qu'ECA se prête à l'implémentation de mécanismes inspirés des sciences cognitives : un mécanisme d'attention et un   moteur de jeu interactionnel, permettant de simuler les conséquences de différentes décisions avant d'en sélectionner une. 
-Des signaux d'erreur de prédiction, générés par différence entre les interactions prévues et les interaction énactées, peuvent déclencher des comportements permettant de calibrer certains paramètres de l'architecture. 
+Des signaux d'erreur de prédiction, générés par différence entre les interactions prévues et les interactions énactées, peuvent déclencher des comportements permettant de calibrer certains paramètres de l'architecture. 
 
 
 Ces expérimentations n'ont toutefois pas permis de reproduire, dans un contexte spatio-séquentiel, une émergence de signification empirique analogue à celle observée dans un contextes purement séquentiels (Sec.~\ref{sec:demo-schema}).
@@ -619,14 +619,14 @@ Le couplage structurel spatio-séquentiel n'évolue pas, et les robots ne font p
 
 
 Plus généralement, cette conception du développement cognitif s'inscrit dans les étapes illustrées en  Figure~\ref{fig:perspective}. 
-Ces étapes visent à combler un fossé existant actuellement entre les apprentissages purement adaptatifs, comme en apprentissage par renforcement computationnel, et les mécanismes de raisonnement symbolique tels que NARS. 
+Ces étapes visent à combler un fossé existant actuellement entre les apprentissages purement adaptatifs, comme en apprentissage par renforcement computationnel, et les mécanismes de raisonnement logique tels que NARS. 
 
 
 
 \begin{figure}[ht]
 	\centering
 	\includegraphics[width=0.95\textwidth]{Figures/5_perspective.pdf}
-	\caption{Etapes de développement cognitif pour progresser des systèmes adaptatifs vers les systèmes de raisonnement symbolique.}
+	\caption{Etapes de développement cognitif pour progresser des systèmes adaptatifs vers les systèmes de raisonnement logique.}
 	\label{fig:perspective}
 \end{figure}
 
@@ -638,7 +638,7 @@ Ces phénomènes correspondent à des objets ou à d'autres agents caractérisé
 Sur la base de ces représentations, l'agent pourra se fixer des objectifs concrets tels que se déplacer vers un lieu choisi, ou effectuer une action sur un objet. 
 Cette étape permettrait un renversement des principes de génération des comportements: le passage de comportements instinctifs basés sur les habitudes, à des actions intentionnelles dirigées par des objectifs. 
 L'identification d'autres agents dans l'environnement ouvrira également la voie à des comportements sociaux tels que l'imitation et la communication.
-Ces mécanismes de représentation des objets physiques et de résolution de problèmes concrets pourraient ensuite sous-tendre la capacité de raisonnement symbolique (étape 4). 
+Ces mécanismes de représentation des objets physiques et de résolution de problèmes concrets pourraient ensuite sous-tendre la capacité de raisonnement logiques sur des symboles issus de l'expérience sensorimotrice et motivationnelle de l'agent (étape 4). 
 
 %réaliser un basculement vers un regard objectif sur le monde, avec la construction de représentations de lieux et de phénomènes. Ce basculement permettrait de passer de comportements déterminés par des habitudes à des comportements déterminés par des objectifs concrets, tels que d'atteindre un lieu que l'agent se serait fixé comme objectif.  
 

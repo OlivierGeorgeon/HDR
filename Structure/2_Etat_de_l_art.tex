@@ -28,10 +28,13 @@ La troisième partie présente les méthodes employées pour l'évaluation de ce
 
 \noindent
 Cette section introduit les théories et concepts impliqués dans la conception d'un \an{software} contrôlant un agent autonome capable de développement cognitif. 
-J'utilise le terme \an{software} comme un terme général englobant les notions de programme, de logiciel, ou d'algorithme au sens large: il recouvre à la fois le code et toutes sortes de données stockées en mémoire.  
-Par rapport aux termes \emph{programme} et \emph{algorithme}, \an{software} présente l'avantage de ne pas évoquer un processus figé, mais d'ouvrir la possibilité d'une évolution de sa propre structure.
-
-
+J'utilise le terme \an{software} comme un terme général englobant les notions de programme et de logiciel 
+%, et d'algorithme 
+au sens large: il recouvre à la fois le code et toutes sortes de données stockées en mémoire.  
+%Par rapport aux termes \emph{programme} et \emph{algorithme}, \an{software} présente l'avantage de ne pas évoquer un processus figé, mais d'ouvrir la possibilité d'une évolution de sa propre structure.
+Ce choix va dans le sens de l'article de Peter Wegner \an{Interactive foundations of computing} \cite{wegner_interactive_1998} qui argumente que le terme \emph{algorithme} est trop restrictif pour qualifier un dispositif computationnel interactif dynamique car ce terme désigne un processus de calcul statique opéré sur un ensemble fini d'arguments.
+Je n'adopte cependant pas le terme de \emph{machine d'interaction} proposé par Wegner: 
+les \an{softwares} présentés ici s'exécutent bien sur des machines de Turing.
 
 %Cette section présente les principales théories et conceptualisations par lesquels la recherche actuelle aborde la question de l'apprentissage développemental autonome.  Cette question est posée du point de vue d'un agent artificiel contrôlé par un \an{software}.  Le terme \an{software} est un terme très général qui englobe les notions de programme, de logiciel, ou d'algorithme au sens large. Il recouvre à la fois le code et toutes formes de structures de données.  
 
@@ -105,14 +108,14 @@ Il est fréquent que les données d'entrée de l'agent n'aient de sens qu'en rel
 Par exemple, dans la cybernétique de Norbert Wiener \cite{wiener_cybernetics_1948}, les données d'entrée constituent des \emph{rétroactions} (\an{feedback}) résultant de l'action.  
 De plus, les actions peuvent aussi posséder une structure hiérarchique : certaines actions de haut niveau se découpant en séries d'actions de plus bas niveau.
 Différentes actions peuvent parfois être exécutées en parallèle au cours de périodes de temps qui se recouvrent.
-Si le modèle DDS n'exclut pas de telles possibilités, il comporte néanmoins le risque de conduire à une vision trop appauvrie des systèmes d'IA.
+Si le modèle DDS n'exclut pas de telles possibilités, il comporte le risque de conduire à une vision trop appauvrie des systèmes d'IA.
 Pour illustrer cette diversité de situations, la Figure \ref{fig:dds2} propose différentes déclinaisons du DDS, en remplaçant les termes \an{input} et \an{output} par des termes plus spécialisés. 
 
 
 \begin{figure}[h]
 	\centering
 	\includegraphics[width=0.9\textwidth]{Figures/1_dds2.pdf}
-	\caption{Différentes déclinaisons du système de décision discret (DDS) dans lesquelles le début du cycle est matérialisé par une puce.
+	\caption{Différentes déclinaisons du DDS dans lesquelles le début du cycle est matérialisé par une puce.
 		Gauche: cycle stimulus $\rightarrow $ réponse. 
 		Centre: cycle d'asservissement utilisé en cybernétique. La croix cerclée représente une opération de comparaison entre le \an{feedback} reçu et celui attendu.
 		Droite: plusieurs cycles de décisions hiérarchiques imbriquées.
@@ -128,7 +131,7 @@ La façon dont l'ingénieur conçoit le début et la fin du cycle peut pourtant 
 
 
 Le schéma de droite de la Figure \ref{fig:dds2} montre des cycles d'interactions hiérarchiques imbriqués au cours desquels l'agent prend des décisions impliquant différentes échelles de temps. 
-Le DDS permet de modéliser un telle dynamique impliquant différentes échelles de temps, car certaines parties des entrées et des sorties peuvent être respectivement lues et écrites moins vite que d'autres. 
+Le DDS permet de modéliser un telle dynamique car certaines parties des entrées et des sorties peuvent être lues et écrites moins vite que d'autres. 
 Cette possibilité pourrait apporter des éléments de réponse à la critique de Weinbaum et Veitas en permettant une évolution du couplage entre l'agent et l'environnement impliquant des interactions qui s'exécutent à des échelles de temps variables pas nécessairement prédéfinies par le concepteur. 
 
 %Ce dernier cas soulève la question évoqué par Weinbaum et Veitas de savoir comment le couplage entre l'agent et l'environnement peut évoluer en impliquant des types d'interactions situés à des échelles de temps variables avec le temps. 
@@ -438,7 +441,7 @@ Ce que la théorie de l'énaction rejette c'est l'identification de l'\an{input}
 Comme alternative, la théorie de l'énaction propose le concept de \emph{couplage structurel} entre l'organisme et son environnement. 
 L'ensemble des interactions mises en \oe uvre dans ce couplage est appelé le \emph{domaine relationnel}. 
 La théorie de l'énaction souligne que ce domaine relationnel évolue au cours de la vie de l'organisme d'une façon qui ne dépend pas uniquement de l'organisme mais aussi de l'environnement et de l'histoire de leurs interactions.
-Au fil de cette évolution, l'organisme acquiert des compétences d'interaction de plus en plus élaborées avec son environnement: il apprend simultanément à percevoir l'environnement de manière plus pertinente et à y agir de façon plus efficace.
+Au fil de cette évolution, l'organisme acquiert des compétences d'interaction de plus en plus élaborées: il apprend simultanément à percevoir l'environnement de manière plus pertinente et à y agir de façon plus efficace.
 Cette idée est illustrée par la Figure \ref{fig:enaction} qui représente l'évolution de couplage structurel de deux organismes partant de couplages identiques mais traversant des trajectoires développementales différentes, qui conduisent à des couplages structurels définissant des domaines relationnels différents.  
 Ces différents niveau de couplage sont illustrés d'une autre façon dans la Figure \ref{fig:dds2} (droite) qui montre différents niveaux de boucles d'interaction.
 En fonction des expériences singulières qu'il traverse, chaque organisme construit des boucles différentes à différents niveaux. 
@@ -470,21 +473,26 @@ les habitudes sont \og \an{intimately involved in the constitution of meaningful
 Pour Daniel Hutto et Erik Myin \cite{hutto_radicalizing_2013}, la théorie de l'enaction se décline en trois courants principaux: \emph{autopoïétique}, \emph{sensorimoteur} et \emph{radical}. 
 Le courant autopoïétique correspond à l'approche initialement développée par Varela et Maturana, qui cherche à fonder la cognition sur les processus biologiques des systèmes vivants. 
 L'autopoïèse désigne la capacité d'un système vivant à se produire et à se maintenir lui-même en générant et renouvelant continuellement ses propres composants. 
-Elle implique la \an{fermeture opérationnelle} (\an{operational closure}) du système qui maintient son organisation interne face aux perturbations extérieures.
+Elle implique la \emph{fermeture opérationnelle} (\an{operational closure}) du système qui maintient son organisation interne face aux perturbations extérieures.
 
 Le courant sensorimoteur cherche à expliquer l'expérience perceptive par l'interaction sensorimotrice.
 %L'exemple plus plus emblématique en est la théorie des 
 La théorie des contingences sensorimotrices présentées dans la section précédente se situe dans ce courant. 
-La théorie de l'inférence active, introduite en section \ref{sec:active_inference}, a aussi été rapproché de ce courant par Maxwell Ramstead, Michael Kirschhoff et Karl Friston qui ont affirmé \og \an{active inference is enactive inference} \fg\ \cite{ramstead_tale_2020}. 
+La théorie de l'inférence active, introduite en section \ref{sec:active_inference}, a aussi été rapproché de ce courant par Maxwell Ramstead, Michael Kirschhoff et Karl Friston qui ont affirmé \an{Active Inference is Enactive Inference} \cite{ramstead_tale_2020}. 
 
-Le courant radical est le courant défendu par Hutto et Myin eux-même.
-Ce courant soutient que les formes les plus élémentaires de cognition  ne reposent pas sur une représentation mentale dotées de contenu, mais sur des interactions dynamiques. 
-Les systèmes cognitifs basiques seraient constitués par de schèmes d'engagement sensorimoteurs et des dispositions à agir dans un contexte, sans qu'il soit nécessaire de postuler l'existence de représentations internes.   
+Le courant radical est le courant initialement défendu par Hutto et Myin eux-même.
+Ce courant soutient que les formes les plus élémentaires de cognition  ne reposent pas sur une représentation mentale, mais sur des interactions dynamiques. 
+Les systèmes cognitifs basiques seraient constitués par de schèmes d'engagement sensorimoteur et des dispositions à agir contextualisées, sans qu'il ne soit nécessaire de postuler l'existence de représentations.   
 
 
-Dans ce manuscrit, j'adopte une francisation du verbe \an{to enact} sous la forme du verbe \emph{enacter} pour désigner la mise en \oe uvre d'une boucle d'interaction sensorimotrice. 
-La théorie de l'énaction incite à prendre comme point de départ l'étude de l'organisation autonome de schèmes sensorimoteurs qui ne représentent pas explicitement l'environnement. Sur cette base, elle invite à étudier comment l'acquisition de nouveaux schèmes par sédimentation d'habitudes peut contribuer à une forme d'évolution du couplage structurel.
-Elle invite ensuite à entrevoir ce que Hutto et Myin appelle un \og \an{Evolving Enactivism} \fg\ \cite{hutto_evolving_2017} qui propose d'examiner la cognition comme une articulation entre un mécanisme de schéma non représentationnel et un mécanisme faisant intervenir certaines formes de représentation.
+La théorie de l'énaction m'incite à prendre comme point de départ l'étude de l'organisation autonome de schèmes sensorimoteurs non représentationnels. 
+Elle me conduit à étudier comment l'acquisition de nouveaux schèmes par sédimentation d'habitudes peut contribuer à une forme d'évolution du couplage structurel permettant la fabrication de signification.
+Cela m'amène ensuite à examiner la cognition comme une articulation entre un mécanisme de schéma non représentationnel et un mécanisme faisant intervenir certaines formes de \emph{contenu}.
+Dans ses publications récentes, Hutto pose le problème de l'apparition de contenu mental. 
+Son article écrit avec Satne Glenda \an{The Natural Origins of Content} \cite{hutto_natural_2015} propose l'existence d'une intentionnalité primitive \emph{sans contenu}  mise en \oe uvre par une \og \an{contentless form of cognition} \fg\ à partir de laquelle peut émerger une intentionnalité \emph{avec contenu} mise en \oe uvre par une \og \an{content-involving form of cognition} \fg .
+
+Dans ce manuscrit, je me place dans le cadre de la théorie de l'énaction en adoptant une francisation du verbe \an{to enact} sous la forme du verbe \emph{enacter} pour désigner la mise en \oe uvre d'une boucle d'interaction sensorimotrice. 
+J'aborde le problème de l'\emph{origine du contenu} en partant d'un mécanisme de schéma non représentationnel que j'articule ensuite avec une architecture cognitive \emph{impliquant un contenu}. 
 
 %Weinbaum note que le concept de \an{operational closure} est un concept central de la théorie de l'enaction \cite{weinbaum_open_2015}: 
 
@@ -522,13 +530,13 @@ alors que dans le second cas, les objectifs sont \emph{déterminés} de manière
 L'autonomie constitutive est observée chez les êtres vivants mais peut-elle également exister chez une entité artificielle telle qu'un robot contrôlé par un ordinateur ?  
 Certains auteurs ont proposé une conceptualisation de cette possibilité. 
 Maturana a proposé la notion de \an{plastic structure-determined system} \cite{maturana_organization_1975} pour désigner les systèmes, naturels ou artificiels, qui sont déterminés par une structure interne plastique.
-Il argumente que la structure d'un système informatique est définie par son logiciel (\an{software}).
+Il argumente que la structure d'un système informatique est définie par son \an{software}.
 Dans ce cas, l'autonomie constitutive de l'entité est liée à sa capacité à réorganiser ou développer de nouveaux éléments de \an{software} au fil de son existence. 
 
 Terry Winograd et Fernando Flores \cite{winograd_understanding_1987} introduisent trois types de changement logiciels possibles:  l'ajustement de paramètres, la formation combinatoire de concepts et l'évolution de structure.
 L'évolution de structure d'un software, correspond, en termes informatiques, à la réorganisation de son \emph{code exécutable} et possiblement à l'acquisition de nouveau code exécutable.
 Winograd et Flores argumentent que c'est seulement quand le système initial n'a pas une structure directement reliée à la tâche envisagée par son concepteur qu'un système computationnel peut produire de nouvelles structures modelées par ses interactions avec l'environnement. 
-Ils notent que ceci est valable pour \og \an{any system whose internal structure can change as a result of perturbations, and computer programs share this quality} \fg, et que de tels \an{software} flexibles pourrait dépasser les limitations de leurs programmes initiaux. 
+Ils notent que ceci est valable pour \og \an{any system whose internal structure can change as a result of perturbations, and computer programs share this quality} \fg, et que de tels \an{softwares} flexibles pourraient dépasser les limitations de leurs programmes initiaux. 
 Alexander Riegler \cite{riegler_when_2002} a aussi argumenté que le couplage structurel n'est pas nécessairement limité au domaine physique, mais les \an{softwares} informatiques peuvent aussi devenir \emph{incarnés} par le fait de l'évolution de leur couplage avec leur environnement et construire leurs propres objectifs qui sont nouveaux par rapport au système initial défini par le programmeur. 
 
 %Cette distinction entre code exécutable et donnée a également été faite par Terry Winograd et Fernando Flores \cite{winograd_understanding_1987}.
@@ -542,7 +550,7 @@ Juyang Weng a proposé la notion de \an{self-affecting cognitive architecture} \
 On retrouve également cette idée dans les \an{Gödel Machines} de  Jürgen Schmidhuber \cite{schmidhuber_goedel_2003}.
 Plus récemment, Kristinn Thórisson, Eric Nivel, Ricardo Sanz et Pei Wang ont édité un numéro spécial \og \an{Self-Programming and Constructivist Methodologies for AGI} \fg\ de la revue \an{Journal of Artificial General Intelligence} \cite{thorisson_self-programming_2012}. 
 
-La question de la conception d'un système capable de mettre en \oe uvre des effets d'auto-programmation (\an{self-programming}) demeure malgré tout encore complètement ouverte. 
+La question de la conception d'un système capable de mettre en \oe uvre des effets d'auto-programmation demeure malgré tout encore complètement ouverte. 
 Elle soulève de nombreuses questions auxquelles je tenterai des éléments de réponses, parmi lesquelles: 
 
 \begin{itemize}[label=\scalebox{.85}{$\diamond$}]
@@ -566,12 +574,12 @@ La question n'est donc pas tant de savoir \emph{si} un système est ancré, mais
 %La question est de savoir quel sorte d'ancrage on veut. A quoi est ancré la connaissance ? Est elle ancrée dans le langage, dans la physique ? dans l'expérience 
 
 
-L'influent article de Stephen Harnad \og \an{The symbol grounding problem} \fg\ \cite{harnad_symbol_1990} a initié ce débat en proposant une première approche pour ancrer les symboles dans un niveau \emph{sub-symbolique} fondé sur des représentations dites \emph{iconiques}. 
+L'influent article de Stephen Harnad \an{The Symbol Grounding Problem} \cite{harnad_symbol_1990} a initié ce débat en proposant une première approche pour ancrer les symboles dans un niveau \emph{sub-symbolique} fondé sur des représentations dites \emph{iconiques}. 
 Certains auteurs ont prolongé cette réflexion en l'inscrivant plus solidement dans la théorie empiriste de la connaissance selon laquelle la connaissance s'ancre dans l'\emph{expérience} (c.f., Section \ref{sec:lumieres}). 
-Parmi eux, Pei Wang a introduit l'expression de \emph{sémantique ancrée dans l'expérience} \cite[\an{experience-grounded semantics}]{wang_experience-grounded_2005}.
+Parmi eux, Pei Wang a introduit l'expression de \emph{sémantique ancrée dans l'expérience} \cite[\an{Experience-Grounded Semantics}]{wang_experience-grounded_2005}.
 La sémantique désigne l'étude des mécanismes par lesquels un sens et des conditions de vérité sont attribués aux mots, aux symboles et aux énoncés. 
 
-Wang se réfère aux  travaux d'Alfred Tarski \cite[\an{foundation of semantics} ]{tarski_semantic_1944} pour constater qu'en mathématique comme en intelligence artificielle, la plupart des sémantiques reposent sur un \emph{modèle}.
+Wang se réfère aux  travaux d'Alfred Tarski \cite[\an{Foundation of Semantics}]{tarski_semantic_1944} pour constater qu'en mathématique comme en intelligence artificielle, la plupart des sémantiques reposent sur un \emph{modèle}.
 Dans cette conception dite \an{model-theoretic}, la sémantique d'un langage $L$ implique un modèle $M$ et une interprétation $I$ qui mette en correspondance les mots de $L$ avec les objets et les relations de $M$: ``\an{the meaning of a word in L is defined as its image in M under I, and whether a statement in L is true is determined by whether it is mapped by I onto a fact in M}'' \cite[p.~284]{wang_experience-grounded_2005}. 
 Pour qu'une sémantique \an{model--theoretic} indique ce que les symboles signifient pour l'agent, il faudrait donc qu'elle soit basée sur un modèle construit par l'agent lui-même.
 En effet, si elle se base sur un modèle fourni par un humain, elle indiquera ce que les symboles signifient pour l'humain. 
@@ -581,15 +589,16 @@ Une sémantique ancrée dans l'expérience émerge en même temps que les connai
 
 Wang et ses collègues ont proposé leur \an{Non-Axiomatic Reasoning System} (NARS) comme un exemple de système de sémantique ancrée dans l'expérience. 
 NARS interagit avec un utilisateur dans un langage formel appelé le \emph{Narsais}. 
-Quand NARS rencontre des concepts et des relations, il les encode dans un graphe de connaissance.
-Chaque relation entre concepts se voit attribuer deux valeurs numériques nommées \emph{fréquence} et \emph{confiance}.
+Au fur et à mesure que NARS rencontre des \emph{mots} narsais et des relations, il les encode dans un graphe de connaissance.
+Chaque relation entre mots se voit attribuer deux valeurs numériques nommées \emph{fréquence} et \emph{confiance}.
 NARS met à jour ces valeurs chaque fois qu'il reçoit un énoncé qui confirme ou infirme cette relation par des \an{positive} ou des \an{negative evidences}. 
 La fréquence ($f$) est égale au nombre de \an{positive evidences} divisé par le nombre total d'\an{évidences}, de telle sorte qu'elle soit égale à $1$ s'il n'y a que des \an{positive evidences} et à 0 s'il n'y a que des \an{negative evidences}.
-La confiance ($c$) est le nombre total d'\an{evidences} divisé par le nombre total d'\emph{évidences} plus 1, de telle sorte qu'elle soit nulle s'il y a zéro \an{evidence} et qu'elle tende vers 1 quand le nombre d'\an{evidences} tend vers l'infini. 
+La confiance ($c$) est le nombre total d'\an{evidences} divisé par le nombre total d'\emph{évidences} plus une constante, de telle sorte qu'elle soit nulle s'il y a zéro \an{evidence} et qu'elle tende vers 1 quand le nombre d'\an{evidences} tend vers l'infini. 
 Le tuple $(f,c)$ est appelé un \emph{jugement}.
-Cependant, comme NARS utilise des énoncés composés de concepts et de relations déjà formés par un utilisateur humain, il n'explique pas comment un agent autonome pourrait par lui-même déterminer quels concept et relations sont pertinentes par rapport à ses propres préférences. 
+NARS apprend ainsi des \emph{concepts} sous la forme de structures de graphe reliant des mots jouant des rôle voisins dans l'expérience de l'agent. 
+Cependant, comme NARS utilise des énoncés composés de mots et de relations déjà formés par un utilisateur humain, il n'explique pas comment un agent autonome pourrait par lui-même déterminer quels mots et relations sont pertinentes par rapport à ses propres préférences. 
 
-Ron Sun \cite[\an{Symbol grounding: A new look at an old idea}]{sun_symbol_2000} a argumenté que le sens s'ancrait dans des  \emph{habitudes d'interaction acquises}.
+Ron Sun \cite[\an{Symbol Grounding: A New Look at an Old Idea}]{sun_symbol_2000} a argumenté que le sens s'ancrait dans des  \emph{habitudes d'interaction acquises}.
 Il emprunte le concept \emph{d'être-auprès-de} (\an{sein-bei}) à la phénoménologie de Heidegger évoquée en Section \ref{sec:phenomenologie}, pour argumenter qu'un agent peut acquérir ces habitudes sur la base de tendances à interagir avec les choses sans qu'il n'ait besoin d'objectifs prédéfinis ni de représentations explicites.   
 %En référence au concept heideggerien \emph{d'être-auprès-de} (\an{sein-bei}), Sun argumente qu'un agent peut acquérir ces habitudes d'interactions sur la base de tendances à interagir avec les choses sans qu'il n'aie besoin d'objectifs prédéfinis ni de représentations explicites.   
 %Dileep George et ses collègues ont implémentaté une idée similaire \cite[\an{Behavior is everything: Towards representing concepts with sensorimotor contingencies}]{hay_behavior_2018}. Ils se réfèrent à la théorie des contingences sensorimotrices présentée en Section \ref{sec:SMC} pour proposer un agent qui représente les concepts comme des séquences d'événements d'interaction sensorimotrices.
@@ -637,14 +646,15 @@ Cette motivation est \og close \fg\ dans le sens où elle contraint entièrement
 
 La motivation interne évite de recourir à une fonction de reconnaissance d'un  état-objectif reconnaissable parmi tous les états possibles de l'environnement.
 Elles n'est pourtant pas entièrement déconnectée de l'environnement: elle se base sur des dynamiques de l'état des capteurs et des actionneurs, c'est-à-dire des événements d'interaction. 
-Pierre-Yves Oudeyer et Frederic Kaplan  proposent une classification des motivations internes selon plusieurs axes dans leur article \og \an{What is intrinsic motivation? A typology of computational approaches} \fg \cite{oudeyer_what_2007}.
+Pierre-Yves Oudeyer et Frederic Kaplan  proposent une classification des motivations internes selon plusieurs axes dans leur article \an{What is Intrinsic Motivation? A Typology of Computational Approaches}  \cite{oudeyer_what_2007}.
 Ils distinguent l'axe \emph{homéostatique} -- \emph{hétérostatique}, l'axe \emph{fixe} -- \emph{adaptative}, et l'axe \emph{intrinsèque} -- \emph{extrinsèque}.
 
 La motivation homéostatique vise à maintenir certaines variables internes dans une fourchette de viabilité ou de confort. 
 La motivation hétérostatique pousse au contraire le système à sortir de son équilibre et à perturber l'état des variables internes, sans jamais atteindre un état de satisfaction statique. 
 Une motivation fixe est une motivation qui évalue toujours la même situation de la même manière au cours de l'existence de l'agent. 
 Au contraire, une motivation adaptative évalue la même situation différemment au cours de l'existence de l'agent.
-Enfin, une motivation intrinsèque à l'activité pousse l'agent à effectuer une activité pour le simple fait de l'effectuer, alors que la motivation extrinsèque pousse l'agent à effectuer l'activité pour atteindre un objectif qui en résulte.
+Enfin, une motivation intrinsèque pousse l'agent à effectuer une activité pour le simple fait de l'effectuer, alors que la motivation extrinsèque pousse l'agent à effectuer l'activité pour atteindre un objectif qui en résulte.
+Le terme \emph{intrinsèque} se comprend donc en référence à l'activité plutôt qu'à l'agent.
 
 Des exemples de motivation intrinsèque sont le \an{flow} et la \emph{curiosité}. 
 Du point de vue psychologique, faire une activité en étant motivé par le \an{flow} renvoie au plaisir que procure la maitrise et l'attention liée au contrôle de cette activité. 
@@ -705,8 +715,8 @@ Un monde ouvert se caractérise donc par l’impossibilité d’énumérer exhau
 Le monde physique constitue l'exemple paradigmatique d'un monde ouvert, s'il n'est pas artificiellement restreint par les conditions expérimentales.
 
 Dans l'analyse de la dichotomie entre monde ouvert et monde fermé, il ne faut pas confondre  l'environnement lui-même et le domaine relationnel de l'agent (Section \ref{sec:enaction}). 
-Le domaine relationnel est toujours fermé car il est déterminé par les capteurs et les actionneurs de l'agent. 
-Ceci est vrai indépendamment du fait que les espaces de perception et d'action soient discrets ou continus. 
+Le domaine relationnel peut toujours être considéré comme fermé dans la mesure où il est délimité par les domaines de valeurs possibles des capteurs et des actionneurs. 
+Ceci est vrai indépendamment du fait que ces domaines de valeurs soient modélisées mathématiquement sous forme discrète ou continue. 
 La question devient alors: un agent qui fait l'expérience d'un monde ouvert à travers un domaine relationnel fermé peut-il développer une forme d'apprentissage ouverte? 
 
 Une question pratique est de déterminer comment démontrer de manière convaincante la capacité d'un système à apprendre en monde ouvert. 

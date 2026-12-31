@@ -129,10 +129,10 @@ Ce sera l'objet du projet Petitcat présenté dans la Section \ref{sec:petitcat}
 \subsection{Construction autonome d'un modèle causal spatial}
 
 \noindent
-Un travail exploratoire a été réalisé dans le cadre du doctorat de Jianyong Xue \cite[\an{Causality reconstruction by an autonomous agent}]{xue_causality_2019}.
+Un travail exploratoire a été réalisé dans le cadre du doctorat de Jianyong Xue \cite{xue_constructivist_2020}.
 L'agent était placé dans un environnement susceptible de présenter un objet à sa droite et un autre à sa gauche. 
 Il était doté d'une mémoire spatiale rudimentaire contenant deux emplacements, chacun pouvant prendre trois valeurs distinctes.  
-Le but de cette expérimentation était d'étudier les mécanismes nécessaires pour permettre à l'agent d'apprendre à exploiter cette mémoire pour construire une représentation explicite de l'état de l'environnement sur la base des régularités observées dans son flux d'interaction. 
+Le but de cette expérimentation était d'étudier les mécanismes nécessaires pour permettre à l'agent d'apprendre à exploiter cette mémoire pour construire une représentation explicite de l'état de l'environnement sur la base des régularités observées dans son flux d'interaction \cite[\an{Causality Reconstruction by an Autonomous Agent}]{xue_causality_2019}. 
 
 Inspiré de l'expérimentation du \an{Small Loop Challenge}, l'agent disposait de cinq décisions: \texttt{feel right} et \texttt{feel left} pour toucher à droite et à gauche, \texttt{change right} et \texttt{change left} pour supprimer ou faire apparaitre un objet,  
 et \texttt{feel front} pour toucher simultanément à droite et à gauche et renvoyait un \an{outcome} lié au nombre d'objets touchés:  0, 1 ou 2.
@@ -185,7 +185,7 @@ Nous avons donc recherché un robot offrant une bonne mobilité, des capteurs ca
 Plusieurs plateformes robotiques ont été considérées. 
 Outre les robots e-puck et Eddie présentés en Section \ref{sec:sequentiel-robotique}, et la plateforme Lego de la section précédente, nous avons aussi testé la plateforme TurtleBot. 
 Le TurtleBot est une plateforme commerciale assez répandue dans les laboratoires de recherche.  
-Pour moins de 3000 euros elle embarque un Raspberry Pi hébergeant le logiciel de contrôle robotique ROS, ainsi que des capteurs intéressants tels qu'un lidar et une caméra, et une unité de mesure inertielle. 
+Pour moins de 3000€ elle embarque un Raspberry Pi hébergeant le logiciel de contrôle robotique ROS, ainsi que des capteurs intéressants tels qu'un lidar et une caméra, et une unité de mesure inertielle. 
 Ces capteurs la rendent souvent utilisée pour tester des algorithmes de \an{Simultaneous Localisation And Mapping} (SLAM). 
 A l'usage, cependant, la plateforme ROS s'est montrée inutilement compliquée pour mettre en \oe uvre le modèle SEDP. 
 La présence d'un PC embarqué s'est avérée également inutile dans la mesure où le robot peut être contrôlé à distance via wifi.
@@ -195,14 +195,14 @@ Le premier peut être implémenté sur un PC, et le second sur le robot.
 Ils échangent les informations de décision et d'événements d'interaction énactés par wifi. 
 Ces informations sont relativement synthétiques et facilement encapsulées dans une simple trame au protocole UDP.
 
-Nous avons donc opté pour la plateforme contrôlée par une simple carte Arduino présentée en section suivante, accessible pour un prix inférieur à 200 euro. 
+Nous avons donc opté pour la plateforme contrôlée par une simple carte Arduino présentée en section suivante, accessible pour un prix inférieur à 200€.
 
 \subsection{Configuration matérielle}
 \label{sec:petitcat_hardware}
 
 \noindent
-Nous avons conçu le robot Petitcat en nous appuyant sur une plateforme développée dans le cadre du \an{open source hardware} et commercialisée sous différentes variantes par plusieurs sociétés. 
-Cette plateforme offre plusieurs avantages, à commencer par son prix très modeste inférieur à 200 euros. 
+Nous avons conçu le robot Petitcat en nous appuyant sur une plateforme développée dans le cadre du \an{open source hardware} et commercialisée sous différentes variantes par plusieurs sociétés \cite{schneider_grounding_2024}. 
+%Cette plateforme offre plusieurs avantages, à commencer par son prix très modeste inférieur à 200€. 
 Sa tête mobile lui donne une expressivité par sa capacité à s'orienter vers l'objet sur lequel il porte son attention. 
 Ses roues omnidirectionnelles de type \emph{mecanum} permettent une certaine agilité de déplacement.
 Son télémètre à ultrason, bien qu'étant un capteur très grossier, offre l'avantage sur une caméra de donner une indication de distance. 
